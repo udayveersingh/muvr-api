@@ -20,7 +20,7 @@ class TrustStatResource extends Resource
 {
     protected static ?string $model = TrustStat::class;
 
-    protected static string|BackedEnum|null $navigationIcon = Heroicon::OutlinedRectangleStack;
+    protected static string|BackedEnum|null $navigationIcon = Heroicon::OutlinedShieldCheck;
 
     protected static ?string $recordTitleAttribute = 'name';
 

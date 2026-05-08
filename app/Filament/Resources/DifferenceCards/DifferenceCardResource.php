@@ -20,7 +20,7 @@ class DifferenceCardResource extends Resource
 {
     protected static ?string $model = DifferenceCard::class;
 
-    protected static string|BackedEnum|null $navigationIcon = Heroicon::OutlinedRectangleStack;
+    protected static string|BackedEnum|null $navigationIcon = Heroicon::OutlinedArrowsRightLeft;
 
     protected static ?string $recordTitleAttribute = 'name';
 

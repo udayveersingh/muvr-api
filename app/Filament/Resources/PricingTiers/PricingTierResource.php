@@ -20,7 +20,7 @@ class PricingTierResource extends Resource
 {
     protected static ?string $model = PricingTier::class;
 
-    protected static string|BackedEnum|null $navigationIcon = Heroicon::OutlinedRectangleStack;
+    protected static string|BackedEnum|null $navigationIcon = Heroicon::OutlinedCurrencyDollar;
 
     protected static ?string $recordTitleAttribute = 'name';
 
